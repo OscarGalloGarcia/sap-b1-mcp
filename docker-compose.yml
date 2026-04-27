@@ -1,0 +1,11 @@
+services:
+  sap-b1-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sap-b1-mcp:latest
+    env_file:
+      - .env
+    stdin_open: true
+    tty: false
+    restart: unless-stopped
